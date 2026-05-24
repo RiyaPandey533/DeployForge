@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/css/main.62008f7a.chunk.css",
+    "main.js": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/js/main.c128235a.chunk.js",
+    "main.js.map": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/js/main.c128235a.chunk.js.map",
+    "runtime-main.js": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/js/runtime-main.2bf95974.js",
+    "runtime-main.js.map": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/js/runtime-main.2bf95974.js.map",
+    "static/js/2.e061a857.chunk.js": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/js/2.e061a857.chunk.js",
+    "static/js/2.e061a857.chunk.js.map": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/js/2.e061a857.chunk.js.map",
+    "index.html": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/index.html",
+    "precache-manifest.423eab27f132a1cab9ef654a2e9a92eb.js": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/precache-manifest.423eab27f132a1cab9ef654a2e9a92eb.js",
+    "service-worker.js": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/service-worker.js",
+    "static/css/main.62008f7a.chunk.css.map": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/css/main.62008f7a.chunk.css.map",
+    "static/js/2.e061a857.chunk.js.LICENSE.txt": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/js/2.e061a857.chunk.js.LICENSE.txt",
+    "static/media/image.png": "/sites/5b75bf79-3bf6-4302-86a6-2d3acd191c39/static/media/image.d7265326.png"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.2bf95974.js",
+    "static/js/2.e061a857.chunk.js",
+    "static/css/main.62008f7a.chunk.css",
+    "static/js/main.c128235a.chunk.js"
+  ]
+}
